@@ -1,0 +1,68 @@
+<!-- Personal project by Ayush Kushwaha | 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frame is a curated, responsive photography gallery.">
+  <title>Frame — Image Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Frame home"><span class="brand-mark">F</span> frame<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link active" href="#gallery">Gallery</a><a class="nav-link" href="#about">About</a></nav>
+    <a class="top-cta" href="#gallery">Explore collection <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A CURATED VISUAL JOURNAL</p>
+        <h1>Every picture<br>has a <em>feeling.</em></h1>
+        <p class="hero-text">A little collection of places, details and moments worth keeping. Take your time and explore.</p>
+        <a class="hero-link" href="#gallery">Discover the gallery <span>↓</span></a>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Mountain lake surrounded by dramatic peaks">
+        <div class="image-note"><span>01 / 12</span><span>THE GREAT OUTDOORS</span></div>
+        <div class="hero-stamp">COLLECT<br>THE MOMENTS</div>
+      </div>
+    </section>
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Visual stories<span>.</span></h2></div><p class="section-intro">Browse through the collection<br>and find a new perspective.</p></div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter images by category">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All <span>12</span></button>
+          <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature</button>
+          <button class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture</button>
+          <button class="filter-btn" data-filter="people" aria-pressed="false">People</button>
+          <button class="filter-btn" data-filter="travel" aria-pressed="false">Travel</button>
+        </div>
+        <p class="photo-count"><span id="visible-count">12</span> photographs</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+    </section>
+    <section class="about-section" id="about">
+      <div class="about-number">01 — 04</div>
+      <div><p class="eyebrow">A NOTE ABOUT FRAME</p><h2>See the world<br><em>a little differently.</em></h2></div>
+      <p class="about-copy">Frame is a visual gallery made to celebrate photography. Each image is a window into a different place, mood or moment. Built with care using HTML, CSS and JavaScript.</p>
+    </section>
+  </main>
+  <footer class="footer">
+    <a class="brand" href="#"><span class="brand-mark">F</span> frame<span class="brand-dot">.</span></a>
+    <p>A personal creative project by Ayush Kushwaha</p>
+    <a href="#top" class="back-top">Back to top ↑</a>
+  </footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button class="lightbox-close" id="close-lightbox" aria-label="Close image viewer">×</button>
+    <button class="lightbox-arrow prev" id="prev-image" aria-label="Previous image">‹</button>
+    <figure class="lightbox-figure"><img id="lightbox-image" src="" alt=""><figcaption><span id="lightbox-title"></span><span id="lightbox-counter"></span></figcaption></figure>
+    <button class="lightbox-arrow next" id="next-image" aria-label="Next image">›</button>
+    <p class="lightbox-hint">Use ← → keys to navigate · ESC to close</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
